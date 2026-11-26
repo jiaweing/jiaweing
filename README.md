@@ -97,28 +97,32 @@ jay = jiaweing()
 
 ## Projects
 
-* 🐉 **[Ryu](https://github.com/amajorai/ryu)** (45 stars) - open-source agentic infrastructure
-* 📥 **[DropDrawer](https://github.com/jiaweing/DropDrawer)** (207 stars) - dropdown on desktop, drawer on mobile, for shadcn/ui
-* 🪟 **[ui](https://github.com/jiaweing/ui)** - iOS 26 and macOS 26 inspired components on shadcn/ui
+* 🐉 **[Ryu](https://github.com/amajorai/ryu)** ![stars](https://shieldcn.dev/github/stars/amajorai/ryu.svg?variant=secondary&size=sm) - open-source agentic infrastructure
+* 📥 **[DropDrawer](https://github.com/jiaweing/DropDrawer)** ![stars](https://shieldcn.dev/github/stars/jiaweing/DropDrawer.svg?variant=secondary&size=sm) - dropdown on desktop, drawer on mobile, for shadcn/ui
+* 🪟 **[ui](https://github.com/jiaweing/ui)** ![stars](https://shieldcn.dev/github/stars/jiaweing/ui.svg?variant=secondary&size=sm) - iOS 26 and macOS 26 inspired components on shadcn/ui
+* 📱 **[duo-stock-watch](https://github.com/jiaweing/duo-stock-watch)** ![stars](https://shieldcn.dev/github/stars/jiaweing/duo-stock-watch.svg?variant=secondary&size=sm) - which Apple Stores have an iPhone Duo in stock right now
+* 💼 **[tech-interview-prep](https://github.com/jiaweing/tech-interview-prep)** - software engineering interview practice: patterns, LeetCode, company questions and system design
 * 🎙️ **[voiceprompt](https://github.com/jiaweing/voiceprompt)** - voice-activated teleprompter in the browser
 * 🚦 **[sg-theory-prep](https://github.com/jiaweing/sg-theory-prep)** - practice and cheatsheets for Singapore's BTT, FTT and RTT
-* 📱 **[duo-stock-watch](https://github.com/jiaweing/duo-stock-watch)** - which Apple Stores have an iPhone Duo in stock right now
-* 🌐 **[layer0](https://github.com/amajorai/layer0)** - self-hosted AI memory and RAG layer
-* 🎭 **[backstage](https://github.com/amajorai/backstage)** - open-source YouTube thumbnail studio
+* 🌐 **[layer0](https://github.com/amajorai/layer0)** ![stars](https://shieldcn.dev/github/stars/amajorai/layer0.svg?variant=secondary&size=sm) - self-hosted AI memory and RAG layer
+* 🎭 **[backstage](https://github.com/amajorai/backstage)** ![stars](https://shieldcn.dev/github/stars/amajorai/backstage.svg?variant=secondary&size=sm) - open-source YouTube thumbnail studio
 * ⛩️ **[torii](https://github.com/amajorai/torii)** - Tauri v2 + React 19 desktop app shell
-* ⚡ **[skills](https://github.com/amajorai/skills)** - agent skills for shipping
-* 📂 **[portfolio-dex](https://github.com/jiaweing/portfolio-dex)** - my site, jiaweing.com
+* ⚡ **[skills](https://github.com/amajorai/skills)** ![stars](https://shieldcn.dev/github/stars/amajorai/skills.svg?variant=secondary&size=sm) - agent skills for shipping · [ship.md](https://github.com/amajorai/ship.md) ![stars](https://shieldcn.dev/github/stars/amajorai/ship.md.svg?variant=secondary&size=sm) · [spec.md](https://github.com/amajorai/spec.md) ![stars](https://shieldcn.dev/github/stars/amajorai/spec.md.svg?variant=secondary&size=sm)
+* 📂 **[portfolio-dex](https://github.com/jiaweing/portfolio-dex)** ![stars](https://shieldcn.dev/github/stars/jiaweing/portfolio-dex.svg?variant=secondary&size=sm) - my site, jiaweing.com
 
 <details>
 <summary>Earlier work</summary>
 
-* 🌎 **[lemon8-travel-research-agent](https://github.com/jiaweing/lemon8-travel-research-agent)** - travel guides from Lemon8 posts
+* 🌎 **[lemon8-travel-research-agent](https://github.com/jiaweing/lemon8-travel-research-agent)** ![stars](https://shieldcn.dev/github/stars/jiaweing/lemon8-travel-research-agent.svg?variant=secondary&size=sm) - travel guides from Lemon8 posts
 * 🏨 **[agoda-agent](https://github.com/jiaweing/agoda-agent)** - accommodation guides from Agoda listings
 * 🌙 **[updatenight-agent](https://github.com/jiaweing/updatenight-agent)** - Update Night newsletter with crewAI
-* 🤖 **[GeminiTelegramBot](https://github.com/jiaweing/GeminiTelegramBot)** - Gemini chat and image bot for Telegram
-* 🛩️ **[copilot-chat-api](https://github.com/jiaweing/copilot-chat-api)** - HTTP API for GitHub Copilot
+* 🤖 **[GeminiTelegramBot](https://github.com/jiaweing/GeminiTelegramBot)** ![stars](https://shieldcn.dev/github/stars/jiaweing/GeminiTelegramBot.svg?variant=secondary&size=sm) - Gemini chat and image bot for Telegram
+* 🛩️ **[copilot-chat-api](https://github.com/jiaweing/copilot-chat-api)** ![stars](https://shieldcn.dev/github/stars/jiaweing/copilot-chat-api.svg?variant=secondary&size=sm) - HTTP API for GitHub Copilot
 * 🔐 **[dotnet8-jwt-api-boilerplate](https://github.com/jiaweing/dotnet8-jwt-api-boilerplate)** - .NET 8 API with JWT auth and MySQL
 * ✅ **[verify.supply.tf](https://github.com/jiaweing/verify.supply.tf)** - blockchain product authenticity checks
-* 🧩 **browser tools** - [QR reader](https://github.com/jiaweing/altq-qr-reader-extension) · [Unsplash multiple download](https://github.com/jiaweing/Unsplash-Multiple-Download) · [centered Google search](https://github.com/jiaweing/center-google-search) · [YouTube playlist delete](https://github.com/jiaweing/YouTube-Playlist-Delete-Video)
+* 🩺 **[FYP-THYROID-NODULE-CLASSIFICATION](https://github.com/jiaweing/FYP-THYROID-NODULE-CLASSIFICATION)** ![stars](https://shieldcn.dev/github/stars/jiaweing/FYP-THYROID-NODULE-CLASSIFICATION.svg?variant=secondary&size=sm) - thyroid nodule classification in ultrasound images with a deep CNN
+* 🗺️ **[TF2-Navs](https://github.com/jiaweing/TF2-Navs)** ![stars](https://shieldcn.dev/github/stars/jiaweing/TF2-Navs.svg?variant=secondary&size=sm) - navmeshes for all stock TF2 maps
+* 💘 **[Tinder-OkCupid-Bumble-Auto-Swipe](https://github.com/jiaweing/Tinder-OkCupid-Bumble-Auto-Swipe)** ![stars](https://shieldcn.dev/github/stars/jiaweing/Tinder-OkCupid-Bumble-Auto-Swipe.svg?variant=secondary&size=sm) - auto-swipe for Tinder, OkCupid and Bumble
+* 🧩 **browser tools** - [QR reader](https://github.com/jiaweing/altq-qr-reader-extension) ![stars](https://shieldcn.dev/github/stars/jiaweing/altq-qr-reader-extension.svg?variant=secondary&size=sm) · [Unsplash multiple download](https://github.com/jiaweing/Unsplash-Multiple-Download) ![stars](https://shieldcn.dev/github/stars/jiaweing/Unsplash-Multiple-Download.svg?variant=secondary&size=sm) · [centered Google search](https://github.com/jiaweing/center-google-search) · [YouTube playlist delete](https://github.com/jiaweing/YouTube-Playlist-Delete-Video)
 
 </details>
