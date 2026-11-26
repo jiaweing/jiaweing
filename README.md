@@ -99,30 +99,30 @@ jay = jiaweing()
 
 * 🐉 **[Ryu](https://github.com/amajorai/ryu)** (45 stars) - open-source agentic infrastructure
 * 📥 **[DropDrawer](https://github.com/jiaweing/DropDrawer)** (207 stars) - dropdown on desktop, drawer on mobile, for shadcn/ui
-* 🪟 **[ui](https://github.com/jiaweing/ui)** (4 stars) - iOS 26 and macOS 26 inspired components on shadcn/ui
+* 📂 **[portfolio-dex](https://github.com/jiaweing/portfolio-dex)** (8 stars) - my site, jiaweing.com
 * 📱 **[duo-stock-watch](https://github.com/jiaweing/duo-stock-watch)** (6 stars) - which Apple Stores have an iPhone Duo in stock right now
+* 🌐 **[layer0](https://github.com/amajorai/layer0)** (4 stars) - self-hosted AI memory and RAG layer
+* 🎭 **[backstage](https://github.com/amajorai/backstage)** (4 stars) - open-source YouTube thumbnail studio
+* ⚡ **[skills](https://github.com/amajorai/skills)** (3 stars) - agent skills for shipping · [ship.md](https://github.com/amajorai/ship.md) (6 stars) · [spec.md](https://github.com/amajorai/spec.md) (5 stars)
+* 🪟 **[ui](https://github.com/jiaweing/ui)** (4 stars) - iOS 26 and macOS 26 inspired components on shadcn/ui
 * 💼 **[tech-interview-prep](https://github.com/jiaweing/tech-interview-prep)** - software engineering interview practice: patterns, LeetCode, company questions and system design
 * 🎙️ **[voiceprompt](https://github.com/jiaweing/voiceprompt)** - voice-activated teleprompter in the browser
 * 🚦 **[sg-theory-prep](https://github.com/jiaweing/sg-theory-prep)** - practice and cheatsheets for Singapore's BTT, FTT and RTT
-* 🌐 **[layer0](https://github.com/amajorai/layer0)** (4 stars) - self-hosted AI memory and RAG layer
-* 🎭 **[backstage](https://github.com/amajorai/backstage)** (4 stars) - open-source YouTube thumbnail studio
 * ⛩️ **[torii](https://github.com/amajorai/torii)** - Tauri v2 + React 19 desktop app shell
-* ⚡ **[skills](https://github.com/amajorai/skills)** (3 stars) - agent skills for shipping · [ship.md](https://github.com/amajorai/ship.md) (6 stars) · [spec.md](https://github.com/amajorai/spec.md) (5 stars)
-* 📂 **[portfolio-dex](https://github.com/jiaweing/portfolio-dex)** (8 stars) - my site, jiaweing.com
 
 <details>
 <summary>Earlier work</summary>
 
 * 🌎 **[lemon8-travel-research-agent](https://github.com/jiaweing/lemon8-travel-research-agent)** (7 stars) - travel guides from Lemon8 posts
-* 🏨 **[agoda-agent](https://github.com/jiaweing/agoda-agent)** - accommodation guides from Agoda listings
-* 🌙 **[updatenight-agent](https://github.com/jiaweing/updatenight-agent)** - Update Night newsletter with crewAI
 * 🤖 **[GeminiTelegramBot](https://github.com/jiaweing/GeminiTelegramBot)** (6 stars) - Gemini chat and image bot for Telegram
 * 🛩️ **[copilot-chat-api](https://github.com/jiaweing/copilot-chat-api)** (6 stars) - HTTP API for GitHub Copilot
-* 🔐 **[dotnet8-jwt-api-boilerplate](https://github.com/jiaweing/dotnet8-jwt-api-boilerplate)** - .NET 8 API with JWT auth and MySQL
-* ✅ **[verify.supply.tf](https://github.com/jiaweing/verify.supply.tf)** - blockchain product authenticity checks
 * 🩺 **[FYP-THYROID-NODULE-CLASSIFICATION](https://github.com/jiaweing/FYP-THYROID-NODULE-CLASSIFICATION)** (6 stars) - thyroid nodule classification in ultrasound images with a deep CNN
 * 🗺️ **[TF2-Navs](https://github.com/jiaweing/TF2-Navs)** (10 stars) - navmeshes for all stock TF2 maps
 * 💘 **[Tinder-OkCupid-Bumble-Auto-Swipe](https://github.com/jiaweing/Tinder-OkCupid-Bumble-Auto-Swipe)** (5 stars) - auto-swipe for Tinder, OkCupid and Bumble
 * 🧩 **browser tools** - [QR reader](https://github.com/jiaweing/altq-qr-reader-extension) (8 stars) · [Unsplash multiple download](https://github.com/jiaweing/Unsplash-Multiple-Download) (12 stars) · [centered Google search](https://github.com/jiaweing/center-google-search) · [YouTube playlist delete](https://github.com/jiaweing/YouTube-Playlist-Delete-Video)
+* 🏨 **[agoda-agent](https://github.com/jiaweing/agoda-agent)** - accommodation guides from Agoda listings
+* 🌙 **[updatenight-agent](https://github.com/jiaweing/updatenight-agent)** - Update Night newsletter with crewAI
+* 🔐 **[dotnet8-jwt-api-boilerplate](https://github.com/jiaweing/dotnet8-jwt-api-boilerplate)** - .NET 8 API with JWT auth and MySQL
+* ✅ **[verify.supply.tf](https://github.com/jiaweing/verify.supply.tf)** - blockchain product authenticity checks
 
 </details>
