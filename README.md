@@ -1,4 +1,12 @@
-<!-- Intro  -->
+<p align="center">
+  <a href="https://jiaweing.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png" />
+      <img src=".github/banner.png" alt="What I've built: Ryu, Update Night, titan.tf, Alchemy, Renown, Backstage, Orchard, Megacharged, Decosmic, A Major and Attack on Teufort" width="100%" />
+    </picture>
+  </a>
+</p>
+
 <div align="center">
 <pre>
     ___  ___  ________          ___       __   _______   ___          ________   ________     
@@ -49,13 +57,13 @@ class jiaweing:
     @property
     def achievements(self) -> List[str]:
         return [
-            "Google APAC Solution Challenge 2025 — Top 10",
-            "Dell InnovateFest 2025 — Finalist",
-            "Dell Cloud Native Awards — 1st Place (x2)",
-            "built titan.tf at 15 — 460k+ players, 20k+ Steam members",
+            "Google APAC Solution Challenge 2025: Top 10",
+            "Dell InnovateFest 2025: Finalist",
+            "Dell Cloud Native Awards: 1st Place (x2)",
+            "built titan.tf at 15: 470k+ players, 20k+ Steam members",
             "founded 18 startups, shipped 17 apps",
-            "top 25% Unsplash contributor — 460k+ views, 4.3k+ downloads",
-            "87+ blog posts published",
+            "top 25% Unsplash contributor: 460k+ views, 4.3k+ downloads",
+            "870+ blog posts published",
         ]
 
     @property
@@ -97,12 +105,13 @@ jay = jiaweing()
 
 ## Projects
 
-* 🐉 **[Ryu](https://github.com/amajorai/ryu)** (45 stars) - open-source agentic infrastructure
+* 🐉 **[Ryu](https://github.com/ryuhq/ryu)** (47 stars) - open-source agentic infrastructure
 * 📥 **[DropDrawer](https://github.com/jiaweing/DropDrawer)** (207 stars) - dropdown on desktop, drawer on mobile, for shadcn/ui
 * 📂 **[portfolio-dex](https://github.com/jiaweing/portfolio-dex)** (8 stars) - my site, jiaweing.com
+* 🌸 **[orchard](https://github.com/jiaweing/orchard)** - free Apple Magic Keyboard, Trackpad and Mouse support for Windows
 * 📱 **[duo-stock-watch](https://github.com/jiaweing/duo-stock-watch)** (6 stars) - which Apple Stores have an iPhone Duo in stock right now
-* 🌐 **[layer0](https://github.com/amajorai/layer0)** (4 stars) - self-hosted AI memory and RAG layer
-* 🎭 **[backstage](https://github.com/amajorai/backstage)** (4 stars) - open-source YouTube thumbnail studio
+* 🌐 **[layer0](https://github.com/amajorai/layer0)** (5 stars) - self-hosted AI memory and RAG layer
+* 🎭 **[backstage](https://github.com/amajorai/backstage)** (5 stars) - open-source desktop app for agentic video and image editing
 * ⚡ **[skills](https://github.com/amajorai/skills)** (3 stars) - agent skills for shipping · [ship.md](https://github.com/amajorai/ship.md) (6 stars) · [spec.md](https://github.com/amajorai/spec.md) (5 stars)
 * 🪟 **[ui](https://github.com/jiaweing/ui)** (4 stars) - iOS 26 and macOS 26 inspired components on shadcn/ui
 * 💼 **[tech-interview-prep](https://github.com/jiaweing/tech-interview-prep)** - software engineering interview practice: patterns, LeetCode, company questions and system design
@@ -119,7 +128,7 @@ jay = jiaweing()
 * 🩺 **[FYP-THYROID-NODULE-CLASSIFICATION](https://github.com/jiaweing/FYP-THYROID-NODULE-CLASSIFICATION)** (6 stars) - thyroid nodule classification in ultrasound images with a deep CNN
 * 🗺️ **[TF2-Navs](https://github.com/jiaweing/TF2-Navs)** (10 stars) - navmeshes for all stock TF2 maps
 * 💘 **[Tinder-OkCupid-Bumble-Auto-Swipe](https://github.com/jiaweing/Tinder-OkCupid-Bumble-Auto-Swipe)** (5 stars) - auto-swipe for Tinder, OkCupid and Bumble
-* 🧩 **browser tools** - [QR reader](https://github.com/jiaweing/altq-qr-reader-extension) (8 stars) · [Unsplash multiple download](https://github.com/jiaweing/Unsplash-Multiple-Download) (12 stars) · [centered Google search](https://github.com/jiaweing/center-google-search) · [YouTube playlist delete](https://github.com/jiaweing/YouTube-Playlist-Delete-Video)
+* 🧩 **browser tools** - [QR reader](https://github.com/jiaweing/altq-qr-reader-extension) (10 stars) · [Unsplash multiple download](https://github.com/jiaweing/Unsplash-Multiple-Download) (12 stars) · [centered Google search](https://github.com/jiaweing/center-google-search) · [YouTube playlist delete](https://github.com/jiaweing/YouTube-Playlist-Delete-Video)
 * 🏨 **[agoda-agent](https://github.com/jiaweing/agoda-agent)** - accommodation guides from Agoda listings
 * 🌙 **[updatenight-agent](https://github.com/jiaweing/updatenight-agent)** - Update Night newsletter with crewAI
 * 🔐 **[dotnet8-jwt-api-boilerplate](https://github.com/jiaweing/dotnet8-jwt-api-boilerplate)** - .NET 8 API with JWT auth and MySQL
